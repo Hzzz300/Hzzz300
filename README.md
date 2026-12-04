@@ -45,6 +45,14 @@ patryck@hartz:~$ echo $FOCO
 
 ## `// projetos`
 
+### 🧠 [motor-duplo](https://github.com/Hzzz300/motor-duplo) · destaque
+Painel **NOC multi-máquina** em PowerShell + **Cérebro**: um HUD 3D ao vivo do que um agente de IA (Claude Code) consulta e faz, com linha do tempo da sessão e fila de tarefas que divide o trabalho entre os computadores.
+
+[![Demo](https://img.shields.io/badge/demo-ao_vivo-A855F7?style=flat-square&logo=githubpages&logoColor=white&labelColor=0A0510)](https://hzzz300.github.io/motor-duplo/cerebro.html?demo)
+![PowerShell](https://img.shields.io/badge/PowerShell-0A0510?style=flat-square&logo=powershell&logoColor=A855F7)
+![JavaScript](https://img.shields.io/badge/Canvas_3D-0A0510?style=flat-square&logo=javascript&logoColor=4ADE80)
+![CI](https://img.shields.io/badge/CI-Pester_+_PSScriptAnalyzer-0A0510?style=flat-square&logo=githubactions&logoColor=4ADE80)
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -77,6 +85,32 @@ Laboratórios práticos de **Microsoft Azure** rumo à AZ-104: rede, storage, go
 </td>
 </tr>
 </table>
+
+```bash
+patryck@hartz:~$ ls ~/projetos --status
+```
+
+| Projeto | O que é | Stack | Status |
+|---|---|---|---|
+| [motor-duplo](https://github.com/Hzzz300/motor-duplo) | NOC multi-máquina + HUD 3D do agente de IA | PowerShell · JS | 🟣 em desenvolvimento ativo |
+| [lab-azure](https://github.com/Hzzz300/lab-azure) | Labs de Azure rumo à AZ-104 | Bicep · Azure CLI | 🟡 em desenvolvimento |
+| [inventario-ti](https://github.com/Hzzz300/inventario-ti) | Inventário de ativos com histórico e relatórios | Python · SQLite | 🟢 v1.0 estável |
+| [hzzzz-toolkit](https://github.com/Hzzz300/hzzzz-toolkit) | Diagnóstico e manutenção segura de PCs Windows | PowerShell · Pester | 🟢 v1.0 estável |
+
+<details>
+<summary><b>🎓 Onde tudo começou · SENAI 2023</b></summary>
+<br/>
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [AtividadeSenai](https://github.com/Hzzz300/AtividadeSenai) | **LH Games**: loja virtual com carrossel, vitrine, login e cadastro | HTML · CSS · JS · Bootstrap |
+| [rec-back-end-senai](https://github.com/Hzzz300/rec-back-end-senai) | Clientes PF/PJ com cálculo de imposto (herança e polimorfismo) | C# · .NET 8 |
+| [rec-front-end-senai](https://github.com/Hzzz300/rec-front-end-senai) | Recuperação de front-end + passo a passo do fluxo Git | HTML · Git |
+| [front-endsenai](https://github.com/Hzzz300/front-endsenai) | Primeira versão da LH Games | HTML · Bootstrap |
+
+Projetos acadêmicos concluídos, revisados em 2026 (correções, CI e documentação).
+
+</details>
 
 ---
 

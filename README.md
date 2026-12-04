@@ -103,7 +103,7 @@ patryck@hartz:~$ ls ~/projetos --status
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [AtividadeSenai](https://github.com/Hzzz300/AtividadeSenai) | **LH Games**: loja virtual com carrossel, vitrine, login e cadastro | HTML · CSS · JS · Bootstrap |
+| [AtividadeSenai](https://github.com/Hzzz300/AtividadeSenai) | **LH Games**: loja virtual com carrossel, vitrine, login e cadastro · [▶ demo](https://hzzz300.github.io/AtividadeSenai/) | HTML · CSS · JS · Bootstrap |
 | [rec-back-end-senai](https://github.com/Hzzz300/rec-back-end-senai) | Clientes PF/PJ com cálculo de imposto (herança e polimorfismo) | C# · .NET 8 |
 | [rec-front-end-senai](https://github.com/Hzzz300/rec-front-end-senai) | Recuperação de front-end + passo a passo do fluxo Git | HTML · Git |
 | [front-endsenai](https://github.com/Hzzz300/front-endsenai) | Primeira versão da LH Games | HTML · Bootstrap |
